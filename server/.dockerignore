@@ -1,0 +1,11 @@
+node_modules
+dist
+test
+.env
+*.tsbuildinfo
+Dockerfile
+.dockerignore
+
+coverage
+attachments
+.env.*
